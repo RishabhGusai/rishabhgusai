@@ -1,8 +1,40 @@
-## hi, i am rishabh 
+## Rishabh Gusain | Engineering • AI • Entrepreneurship • Innovation
 
-computer science eng studend<br/>
-tech lead ceo od agis<br/>
-i have won many hackthon and i create and build real world problem<br/>
+ 
+**Connect. Contribute. Create Change.**
+
+Impact is a modern, user-friendly social work platform designed to make community participation easier and more accessible.
+
+The platform helps users discover social initiatives, find volunteering opportunities, connect with organizations, and take meaningful action — all in one place.
+
+## 🚀 Vision
+
+To build a digital ecosystem where anyone can easily find ways to contribute to society and turn small actions into meaningful impact.
+
+## ✨ Key Features
+
+* 🤝 Discover social initiatives and volunteering opportunities
+* 🌱 Explore community-driven projects
+* 📍 Find opportunities based on location and interests
+* 🤖 AI-powered assistant to help users navigate the platform
+* 📊 Track participation and impact
+* 👥 Connect volunteers, organizations, and communities
+* 📱 Clean and responsive user experience
+
+## 🛠️ Tech Stack
+
+* HTML
+* CSS
+* JavaScript
+* React
+* Node.js
+* MongoDB
+* AI Integration
+
+## 🎯 Goal
+
+**Make social work simple, accessible, and impactful for everyone.**
+
 
 
 
